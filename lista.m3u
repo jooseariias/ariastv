@@ -46,6 +46,16 @@ http://m3u.tvcluboficial.com/free/ReachBot/Kip/941.m3u8
 #EXTINF:-1 tvg-name="Telemundo 720p" group-title="Novelas",Telemundo
 http://190.60.46.156:8089/TELEMUNDO/index.m3u8
 
+#EXTINF:-1 tvg-name="Pasiones" group-title="Novelas",Pasiones
+http://181.224.255.210:8001/play/a0s0/index.m3u8
+
+#EXTINF:-1 tvg-name="Tlnovelas" group-title="Novelas",TLnovelas
+http://181.224.255.210:8001/play/a0qm/index.m3u8
+
+#EXTINF:-1 tvg-name="TntNovelas" group-title="Novelas",TNT Novelas
+http://181.224.255.210:8001/play/a0lv/index.m3u8
+
+
 
 # --- DEPORTES ---
 #EXTINF:-1 tvg-name="ESPN 720p" group-title="Deportes",ESPN
@@ -60,6 +70,8 @@ http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/86.m3u8
 #EXTINF:-1 tvg-name="TyC Sports 720p" group-title="Deportes",TyC Sports
 https://amg26268-amg26268c14-freelivesports-emea-10267.playouts.now.amagi.tv/ts-us-e2-n2/playlist/amg26268-sportsstudio-tycsports-freelivesportsemea/playlist.m3u8
 
+#EXTINF:-1 tvg-name="Directv sport" group-title="Deportes",Directv sport
+http://181.224.255.210:8001/play/a0s8/index.m3u8
 
 # --- PELÍCULAS Y CINE ---
 #EXTINF:-1 tvg-name="Warner Channel 720p" group-title="Películas",Warner Channel
@@ -121,6 +133,9 @@ https://d1k3vzh2ivy22k.cloudfront.net/Historia.m3u8
 
 #EXTINF:-1 tvg-name="Discovery Channel" group-title="Documentales",Discovery Channel
 http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/20.m3u8
+
+#EXTINF:-1 tvg-name="Animal Planet" group-title="Documentales",Discovery Channel
+http://181.224.255.210:8001/play/a0lz/index.m3u8
 
 
 # --- MÚSICA Y CULTURA ---

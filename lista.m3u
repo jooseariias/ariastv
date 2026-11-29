@@ -13,7 +13,7 @@ https://canal11saltatv.unpocodeawita.workers.dev/
 https://livetrx01.vodgc.net/eltrecetv/index.m3u8
 
 #EXTINF:-1 tvg-name="Telefe 720p" group-title="Argentina",Telefe
-http://45.173.231.22:8000/play/a053/index.m3u8
+http://181.224.255.210:8001/play/a0q5/index.m3u8
 
 #EXTINF:-1 tvg-name="América TV 720p" group-title="Argentina",América TV
 https://prepublish.f.qaotic.net/a07/americahls-100056/playlist_720p.m3u8
@@ -62,7 +62,7 @@ http://181.224.255.210:8001/play/a0lv/index.m3u8
 http://m3u.tvcluboficial.com/free/ReachBot/Kip/1111.m3u8
 
 #EXTINF:-1 tvg-name="ESPN Premium 720p" group-title="Deportes",ESPN Premium
-https://65.envivosenhd.beer/espnpremium/mono.m3u8?token=2c9a577af6d4a2ea253c743919b31ce848f04c93-fe-1795928251-1795910251
+https://b2zmawnpyww.fubo18.com/espn/mono.m3u8?token=6bb388a60fd34ff0952002b9f93738b50041999d-d8-1795936127-1795918127
 
 #EXTINF:-1 tvg-name="TNT Sports 720p" group-title="Deportes",TNT Sports
 https://bgvnzw5k.fubo18.com/tntsports/mono.m3u8?token=7b3bab14b571ab4612c3805fa1ca7d0b17b3e4e5-f5-1795928335-1795910335
@@ -98,6 +98,9 @@ http://45.171.64.30:6060/play/a00i/index.m3u8
 #EXTINF:-1 tvg-name="Golden Edge 720p" group-title="Películas",Golden Edge
 http://15.204.196.147:22880/RECEPCION-GOLDEN_EDGE-LATAM-FHD/video.m3u8
 
+#EXTINF:-1 tvg-name="Golden 720p" group-title="Películas",Golden 
+http://181.224.255.210:8001/play/a0qg/index.m3u8
+
 #EXTINF:-1 tvg-name="Cinemax 720p" group-title="Películas",Cinemax
 https://streaming.onnethn.com/CINEMAX/playlist.m3u8
 
@@ -107,14 +110,27 @@ http://45.134.141.161:2200/ARG/TNT/index.m3u8
 #EXTINF:-1 tvg-name="Studio Universal 720p" group-title="Películas",Studio Universal
 http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/53.m3u8
 
+#EXTINF:-1 tvg-name="SPACE 720p" group-title="Películas",Spece
+http://181.224.255.210:8001/play/a0ma/index.m3u8
+
 #EXTINF:-1 tvg-name="Cinecanal 720p" group-title="Películas",Cinecanal
 http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/17.m3u8
 
 #EXTINF:-1 tvg-name="Cine Terror" group-title="Películas",Cine Terror
 https://jmp2.uk/plu-5d8d180092e97a5e107638d3.m3u8
 
-#EXTINF:-1 tvg-name="ANX" group-title="Entretenimiento",ANX
+#EXTINF:-1 tvg-name="ANX" group-title="Películas",ANX
 http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/10.m3u8
+
+#EXTINF:-1 tvg-name="Lifetime" group-title="Películas",Lifetime
+http://181.224.255.210:8001/play/a0q6/index.m3u8
+
+#EXTINF:-1 tvg-name="Fx" group-title="Películas",Fx
+http://181.224.255.210:8001/play/a0ge/index.m3u8
+
+#EXTINF:-1 tvg-name="HBO Signature" group-title="Películas",HBO Signature
+http://181.224.255.210:8001/play/a0re/index.m3u8
+
 
 # --- NOVELAS ---
 
@@ -136,6 +152,9 @@ http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/20.m3u8
 
 #EXTINF:-1 tvg-name="Animal Planet" group-title="Documentales",Discovery Channel
 http://181.224.255.210:8001/play/a0lz/index.m3u8
+
+#EXTINF:-1 tvg-name="E! " group-title="Documentales",E!
+http://181.224.255.210:8001/play/a0q3/index.m3u8
 
 
 # --- MÚSICA Y CULTURA ---

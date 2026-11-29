@@ -165,9 +165,6 @@ http://181.224.255.210:8001/play/a0q3/index.m3u8
 # --- MÚSICA Y CULTURA ---
 
 
-#EXTINF:-1 tvg-name="Folkloreando TV" group-title="Música y Cultura",Folkloreando TV
-https://stmvideo6.livecastv.com/radioactivasanjuan/radioactivasanjuan/playlist.m3u8
-
 
 # --- RADIO ---
 #EXTINF:-1 tvg-name="N50" group-title="Radio",N50

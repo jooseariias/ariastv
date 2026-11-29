@@ -62,10 +62,10 @@ http://181.224.255.210:8001/play/a0lv/index.m3u8
 http://m3u.tvcluboficial.com/free/ReachBot/Kip/1111.m3u8
 
 #EXTINF:-1 tvg-name="ESPN Premium 720p" group-title="Deportes",ESPN Premium
-http://45.134.141.161:2200/ARG/ESPN_Premium_Argentina_HD/tracks-v1a1/mono.m3u8
+https://65.envivosenhd.beer/espnpremium/mono.m3u8?token=2c9a577af6d4a2ea253c743919b31ce848f04c93-fe-1795928251-1795910251
 
 #EXTINF:-1 tvg-name="TNT Sports 720p" group-title="Deportes",TNT Sports
-http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/86.m3u8
+https://bgvnzw5k.fubo18.com/tntsports/mono.m3u8?token=7b3bab14b571ab4612c3805fa1ca7d0b17b3e4e5-f5-1795928335-1795910335
 
 #EXTINF:-1 tvg-name="TyC Sports 720p" group-title="Deportes",TyC Sports
 https://amg26268-amg26268c14-freelivesports-emea-10267.playouts.now.amagi.tv/ts-us-e2-n2/playlist/amg26268-sportsstudio-tycsports-freelivesportsemea/playlist.m3u8

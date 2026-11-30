@@ -2,7 +2,7 @@
 
 # --- ARGENTINA ---
 
-#EXTINF:-1 tvg-name="Norte TV 720p" group-title="Tucumán",Norte TV 
+#EXTINF:-1 tvg-name="Norte TV 720p" group-title="Tucumán",Norte TV
 https://ntvcanal7.com.ar:81/dash/stream.mpd
 
 #EXTINF:-1 tvg-name="Panc Tv" group-title="Tucumán",Panc Tv
@@ -25,6 +25,7 @@ https://prepublish.f.qaotic.net/a07/americahls-100056/playlist_720p.m3u8
 
 
 # --- INFANTILES ---
+
 #EXTINF:-1 tvg-name="Cartoon Network 720p" group-title="Infantiles",Cartoon Network
 http://45.173.12.70:8000/play/a0fj
 
@@ -48,6 +49,7 @@ http://m3u.tvcluboficial.com/free/ReachBot/Kip/941.m3u8
 
 
 # --- NOVELAS Y ENTRETENIMIENTO ---
+
 #EXTINF:-1 tvg-name="Telemundo 720p" group-title="Novelas",Telemundo
 http://190.60.46.156:8089/TELEMUNDO/index.m3u8
 
@@ -61,16 +63,10 @@ http://181.224.255.210:8001/play/a0qm/index.m3u8
 http://181.224.255.210:8001/play/a0lv/index.m3u8
 
 
-
 # --- DEPORTES ---
+
 #EXTINF:-1 tvg-name="ESPN 720p" group-title="Deportes",ESPN
 http://m3u.tvcluboficial.com/free/ReachBot/Kip/1111.m3u8
-
-#EXTINF:-1 tvg-name="ESPN Premium 720p" group-title="Deportes",ESPN Premium
-https://b2zmawnpyww.fubo18.com/espn/mono.m3u8?token=6bb388a60fd34ff0952002b9f93738b50041999d-d8-1795936127-1795918127
-
-#EXTINF:-1 tvg-name="TNT Sports 720p" group-title="Deportes",TNT Sports
-https://bgvnzw5k.fubo18.com/tntsports/mono.m3u8?token=7b3bab14b571ab4612c3805fa1ca7d0b17b3e4e5-f5-1795928335-1795910335
 
 #EXTINF:-1 tvg-name="TyC Sports 720p" group-title="Deportes",TyC Sports
 https://amg26268-amg26268c14-freelivesports-emea-10267.playouts.now.amagi.tv/ts-us-e2-n2/playlist/amg26268-sportsstudio-tycsports-freelivesportsemea/playlist.m3u8
@@ -78,7 +74,9 @@ https://amg26268-amg26268c14-freelivesports-emea-10267.playouts.now.amagi.tv/ts-
 #EXTINF:-1 tvg-name="Directv sport" group-title="Deportes",Directv sport
 http://181.224.255.210:8001/play/a0s8/index.m3u8
 
+
 # --- PELÍCULAS Y CINE ---
+
 #EXTINF:-1 tvg-name="Warner Channel 720p" group-title="Películas",Warner Channel
 http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/68.m3u8
 
@@ -103,7 +101,7 @@ http://45.171.64.30:6060/play/a00i/index.m3u8
 #EXTINF:-1 tvg-name="Golden Edge 720p" group-title="Películas",Golden Edge
 http://181.224.255.210:8001/play/a0qu/index.m3u8
 
-#EXTINF:-1 tvg-name="Golden 720p" group-title="Películas",Golden 
+#EXTINF:-1 tvg-name="Golden 720p" group-title="Películas",Golden
 http://181.224.255.210:8001/play/a0qg/index.m3u8
 
 #EXTINF:-1 tvg-name="Cinemax 720p" group-title="Películas",Cinemax
@@ -115,7 +113,7 @@ http://45.134.141.161:2200/ARG/TNT/index.m3u8
 #EXTINF:-1 tvg-name="Studio Universal 720p" group-title="Películas",Studio Universal
 http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/53.m3u8
 
-#EXTINF:-1 tvg-name="SPACE 720p" group-title="Películas",Spece
+#EXTINF:-1 tvg-name="SPACE 720p" group-title="Películas",SPACE
 http://181.224.255.210:8001/play/a0ma/index.m3u8
 
 #EXTINF:-1 tvg-name="Cinecanal 720p" group-title="Películas",Cinecanal
@@ -130,7 +128,7 @@ http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/10.m3u8
 #EXTINF:-1 tvg-name="Lifetime" group-title="Películas",Lifetime
 http://181.224.255.210:8001/play/a0q6/index.m3u8
 
-#EXTINF:-1 tvg-name="Fx" group-title="Películas",Fx
+#EXTINF:-1 tvg-name="Fx" group-title="Películas",FX
 http://181.224.255.210:8001/play/a0ge/index.m3u8
 
 #EXTINF:-1 tvg-name="HBO Signature" group-title="Películas",HBO Signature
@@ -139,33 +137,35 @@ http://181.224.255.210:8001/play/a0re/index.m3u8
 
 # --- NOVELAS ---
 
-#EXTINF:-1 tvg-name="NOVELAS PLUTO 720p" group-title="NOVELAS",History
+#EXTINF:-1 tvg-name="NOVELAS PLUTO 720p" group-title="Novelas",History
 https://jmp2.uk/plu-5dcde0cc2efd2700090b7ff4.m3u8
 
-#EXTINF:-1 tvg-name="LAS ESTRELLAS" group-title="NOVELAS",LAS ESTRELLAS
+#EXTINF:-1 tvg-name="LAS ESTRELLAS" group-title="Novelas",LAS ESTRELLAS
 https://channel01-onlymex.akamaized.net/hls/live/2022749/event01/index.m3u8
 
-#EXTINF:-1 tvg-name="SONY NOVELAS" group-title="NOVELAS",SONY NOVELAS
+#EXTINF:-1 tvg-name="SONY NOVELAS" group-title="Novelas",SONY NOVELAS
 https://8d4a17fe54c04f04bb010a8d291c7d41.mediatailor.us-east-1.amazonaws.com/v1/master/44f73ba4d03e9607dcd9bebdcb8494d86964f1d8/LG-mx_SonyOneNovelas/playlist.m3u8
 
+
 # --- DOCUMENTALES ---
+
 #EXTINF:-1 tvg-name="History 720p" group-title="Documentales",History
 https://d1k3vzh2ivy22k.cloudfront.net/Historia.m3u8
 
 #EXTINF:-1 tvg-name="Discovery Channel" group-title="Documentales",Discovery Channel
 http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/20.m3u8
 
-#EXTINF:-1 tvg-name="Animal Planet" group-title="Documentales",Discovery Channel
+#EXTINF:-1 tvg-name="Animal Planet" group-title="Documentales",Animal Planet
 http://181.224.255.210:8001/play/a0lz/index.m3u8
 
-#EXTINF:-1 tvg-name="E! " group-title="Documentales",E!
+#EXTINF:-1 tvg-name="E!" group-title="Documentales",E!
 http://181.224.255.210:8001/play/a0q3/index.m3u8
 
 
 # --- MÚSICA Y CULTURA ---
 
 
-
 # --- RADIO ---
+
 #EXTINF:-1 tvg-name="N50" group-title="Radio",N50
 http://www.radiosargentina.com.ar/php/tvm3u.php?id=DIAR0201

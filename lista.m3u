@@ -77,6 +77,13 @@ https://amg26268-amg26268c14-freelivesports-emea-10267.playouts.now.amagi.tv/ts-
 #EXTINF:-1 tvg-name="Directv sport" group-title="Deportes",Directv sport
 http://181.224.255.210:8001/play/a0s8/index.m3u8
 
+#EXTINF:-1 tvg-name="ESPN Premiun" group-title="Deportes",Directv sport
+https://ewvz.fubo18.com/espnpremium/mono.m3u8?token=9ffcd34504f77dec02ed48249f094398391e43b0-5b-1796188386-1796170386
+
+#EXTINF:-1 tvg-name="TNT Sport Premiun" group-title="Deportes",Directv sport
+https://b2zmawnpyww.fubo18.com/tntsports/mono.m3u8?token=71dc54889139a183614eb442badde58d80aede5b-58-1796188579-1796170579
+
+
 
 # --- PELÍCULAS Y CINE ---
 

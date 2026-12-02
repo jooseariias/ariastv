@@ -72,15 +72,15 @@ http://181.224.255.210:8001/play/a0lv/index.m3u8
 http://m3u.tvcluboficial.com/free/ReachBot/Kip/1111.m3u8
 
 #EXTINF:-1 tvg-name="TyC Sports 720p" group-title="Deportes",TyC Sports
-https://amg26268-amg26268c14-freelivesports-emea-10267.playouts.now.amagi.tv/ts-us-e2-n2/playlist/amg26268-sportsstudio-tycsports-freelivesportsemea/playlist.m3u8
+https://93.domhsd.com/tyc/mono.m3u8?token=d1e905acd11be9d829de8c51451823147566749d-e0-1796270231-1796252231
 
 #EXTINF:-1 tvg-name="Directv sport" group-title="Deportes",Directv sport
 http://181.224.255.210:8001/play/a0s8/index.m3u8
 
-#EXTINF:-1 tvg-name="ESPN Premiun" group-title="Deportes",Directv sport
+#EXTINF:-1 tvg-name="ESPN Premiun" group-title="Deportes",ESPN Premiun
 https://ewvz.fubo18.com/espnpremium/mono.m3u8?token=9ffcd34504f77dec02ed48249f094398391e43b0-5b-1796188386-1796170386
 
-#EXTINF:-1 tvg-name="TNT Sport Premiun" group-title="Deportes",Directv sport
+#EXTINF:-1 tvg-name="TNT Sport Premiun" group-title="Deportes",TNT Sport P
 https://b2zmawnpyww.fubo18.com/tntsports/mono.m3u8?token=71dc54889139a183614eb442badde58d80aede5b-58-1796188579-1796170579
 
 

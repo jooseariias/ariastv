@@ -23,6 +23,9 @@ http://181.224.255.210:8001/play/a0q5/index.m3u8
 #EXTINF:-1 tvg-name="América TV 720p" group-title="Argentina",América TV
 https://prepublish.f.qaotic.net/a07/americahls-100056/playlist_720p.m3u8
 
+#EXTINF:-1 tvg-name="Canal 26 720p" group-title="Argentina",Canal 26
+https://prepublish.f.qaotic.net/a07/americahls-100056/playlist_720p.m3u8
+
 
 # --- INFANTILES ---
 

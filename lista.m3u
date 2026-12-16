@@ -2,19 +2,13 @@
 
 # --- ARGENTINA ---
 
-#EXTINF:-1 tvg-name="Norte TV 720p" group-title="Tucumán",Norte TV
-https://ntvcanal7.com.ar:81/dash/stream.mpd
-
 #EXTINF:-1 tvg-name="Argentinisima TV 720p" group-title="Tucumán",Argentinisima TV
 https://stream1.sersat.com/hls/argentinisima.m3u8
-
-#EXTINF:-1 tvg-name="Panc Tv" group-title="Tucumán",Panc Tv
-https://panel.host-live.com:19360/20004/20004.m3u8
 
 #EXTINF:-1 tvg-name="Telefe Tucumán 720p" group-title="Tucumán",Telefe Tucumán
 https://g2.mc-hor.transport.edge-access.net/a05/ngrp:elochotv-100168_all/Playlist.m3u8?sense=true
 
-#EXTINF:-1 tvg-name="Cosmo Tucuman 720p" group-title="Argentina",Canal 8 Salta
+#EXTINF:-1 tvg-name="Cosmo Tucuman 720p" group-title="Argentina",Cosmo Tuc
 https://canaletaplus.com:3922/live/cosmoslive.m3u8
 
 #EXTINF:-1 tvg-name="El Trece 720p" group-title="Argentina",El Trece
@@ -46,9 +40,6 @@ http://181.78.8.199:8000/play/a0dn/index.m3u8
 
 #EXTINF:-1 tvg-name="Disney Jr HD 720p" group-title="Infantiles",Disney Jr HD
 http://181.78.14.26:4000/play/a073/index.m3u8
-
-#EXTINF:-1 tvg-name="Tooncast 720p" group-title="Infantiles",Tooncast
-http://m3u.tvcluboficial.com/free/ReachBot/Kip/941.m3u8
 
 #EXTINF:-1 tvg-name="Dragon ball z 720p" group-title="Infantiles",Dragon ball z
 https://jmp2.uk/plu-68e8fd7c3ede4398bc69af93.m3u8
@@ -134,8 +125,6 @@ http://45.134.141.161:2200/ARG/TNT/index.m3u8
 #EXTINF:-1 tvg-name="Studio Universal 720p" group-title="Películas",Studio Universal
 http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/53.m3u8
 
-#EXTINF:-1 tvg-name="SPACE 720p" group-title="Películas",SPACE
-http://181.224.255.210:8001/play/a0ma/index.m3u8
 
 #EXTINF:-1 tvg-name="Cinecanal 720p" group-title="Películas",Cinecanal
 http://181.224.255.210:8001/play/a0ob/index.m3u8

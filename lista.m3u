@@ -5,14 +5,17 @@
 #EXTINF:-1 tvg-name="Norte TV 720p" group-title="Tucumán",Norte TV
 https://ntvcanal7.com.ar:81/dash/stream.mpd
 
+#EXTINF:-1 tvg-name="Argentinisima TV 720p" group-title="Tucumán",Argentinisima TV
+https://stream1.sersat.com/hls/argentinisima.m3u8
+
 #EXTINF:-1 tvg-name="Panc Tv" group-title="Tucumán",Panc Tv
 https://panel.host-live.com:19360/20004/20004.m3u8
 
 #EXTINF:-1 tvg-name="Telefe Tucumán 720p" group-title="Tucumán",Telefe Tucumán
 https://g2.mc-hor.transport.edge-access.net/a05/ngrp:elochotv-100168_all/Playlist.m3u8?sense=true
 
-#EXTINF:-1 tvg-name="Canal 8 Salta 720p" group-title="Argentina",Canal 8 Salta
-https://canal11saltatv.unpocodeawita.workers.dev/
+#EXTINF:-1 tvg-name="Cosmo Tucuman 720p" group-title="Argentina",Canal 8 Salta
+https://canaletaplus.com:3922/live/cosmoslive.m3u8
 
 #EXTINF:-1 tvg-name="El Trece 720p" group-title="Argentina",El Trece
 https://livetrx01.vodgc.net/eltrecetv/index.m3u8
@@ -30,13 +33,10 @@ https://prepublish.f.qaotic.net/a07/americahls-100056/playlist_720p.m3u8
 # --- INFANTILES ---
 
 #EXTINF:-1 tvg-name="Cartoon Network 720p" group-title="Infantiles",Cartoon Network
-http://45.173.12.70:8000/play/a0fj
-
-#EXTINF:-1 tvg-name="Cartoonito 720p" group-title="Infantiles",Cartoonito
-http://45.173.12.70:8000/play/a0fj
+https://cdnbarinas.tvzamora.com/cartoon_network/index.m3u8
 
 #EXTINF:-1 tvg-name="Nickelodeon 720p" group-title="Infantiles",Nickelodeon
-http://181.78.79.131:8000/play/a0qm
+https://jmp2.uk/plu-6824cda00101510f9eeaa011.m3u8
 
 #EXTINF:-1 tvg-name="Nick Jr HD 720p" group-title="Infantiles",Nick Jr HD
 https://streaming.onnethn.com/NICK_JR/playlist.m3u8
@@ -52,6 +52,9 @@ http://m3u.tvcluboficial.com/free/ReachBot/Kip/941.m3u8
 
 #EXTINF:-1 tvg-name="Dragon ball z 720p" group-title="Infantiles",Dragon ball z
 https://jmp2.uk/plu-68e8fd7c3ede4398bc69af93.m3u8
+
+#EXTINF:-1 tvg-name="Bob Esponja 720p" group-title="Infantiles",Bob Esponja
+https://jmp2.uk/plu-6254598f5083f800076d8563.m3u8
 
 
 # --- NOVELAS Y ENTRETENIMIENTO ---
@@ -75,7 +78,7 @@ http://181.224.255.210:8001/play/a0lv/index.m3u8
 http://m3u.tvcluboficial.com/free/ReachBot/Kip/1111.m3u8
 
 #EXTINF:-1 tvg-name="TyC Sports 720p" group-title="Deportes",TyC Sports
-https://93.domhsd.com/tyc/mono.m3u8?token=d1e905acd11be9d829de8c51451823147566749d-e0-1796270231-1796252231
+https://amg26268-amg26268c14-freelivesports-emea-10267.playouts.now.amagi.tv/ts-us-e2-n2/playlist/amg26268-sportsstudio-tycsports-freelivesportsemea/playlist.m3u8
 
 #EXTINF:-1 tvg-name="Directv sport" group-title="Deportes",Directv sport
 http://181.224.255.210:8001/play/a0s8/index.m3u8
@@ -110,6 +113,11 @@ http://45.171.64.30:6060/play/a00k/index.m3u8
 
 #EXTINF:-1 tvg-name="HBO 2" group-title="Películas",HBO 2
 http://45.171.64.30:6060/play/a00i/index.m3u8
+
+#EXTINF:-1 tvg-name="HBO" group-title="Películas" audio-track="spa",HBO (Español)
+http://45.171.64.30:6060/play/a00i/index.m3u8
+
+
 
 #EXTINF:-1 tvg-name="Golden Edge 720p" group-title="Películas",Golden Edge
 http://181.224.255.210:8001/play/a0qu/index.m3u8
@@ -169,7 +177,7 @@ https://d1k3vzh2ivy22k.cloudfront.net/Historia.m3u8
 http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/20.m3u8
 
 #EXTINF:-1 tvg-name="Animal Planet" group-title="Documentales",Animal Planet
-http://181.224.255.210:8001/play/a0lz/index.m3u8
+https://cdnbarinas.tvzamora.com/animal_planet/index.m3u8
 
 #EXTINF:-1 tvg-name="E!" group-title="Documentales",E!
 http://181.224.255.210:8001/play/a0q3/index.m3u8
